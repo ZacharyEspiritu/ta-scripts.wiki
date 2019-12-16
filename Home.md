@@ -1,0 +1,1 @@
+Welcome to the `ta-scripts` wiki! The purpose of these pages are to leave notes about general recommendations for TAing or organization that don't necessarily fit within the context of code inside of a Github repository.
