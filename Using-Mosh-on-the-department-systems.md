@@ -28,7 +28,11 @@ Here's some example use-cases for Mosh, taken from their home page:
 
 5. You're all set!
 
-## Extra (optional) steps for MacOS
+# Extra Things To Do with Mosh
+
+This contains optional instructions for using `mosh`.
+
+## macOS
 
 If you're using MacOS and are using Tunnelblick to connect to the OpenVPN server (as recommended by the Brown CS setup page), you can control Tunnelblick from the command-line using AppleScript. This can be helpful as you can then set up an alias that automatically connects to the Brown CS VPN when you try to run `mosh` so you don't have to remember to turn it on manually beforehand.
 
