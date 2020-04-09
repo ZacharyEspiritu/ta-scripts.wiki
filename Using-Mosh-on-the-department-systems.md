@@ -28,7 +28,7 @@ Here's some example use-cases for Mosh, taken from their home page:
 
 5. You're all set!
 
-# Extra Things To Do with Mosh
+# Extra Things To Do with `mosh`
 
 This section contains optional instructions for using `mosh` for various operating systems. They are not required to use Mosh.
 
