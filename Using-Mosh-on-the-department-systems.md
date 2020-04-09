@@ -30,7 +30,7 @@ Here's some example use-cases for Mosh, taken from their home page:
 
 # Extra Things To Do with Mosh
 
-This contains optional instructions for using `mosh`.
+This section contains optional instructions for using `mosh` for various operating systems. They are not required to use Mosh.
 
 ## macOS
 
